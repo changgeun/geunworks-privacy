@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>내약기록 MedNote 개인정보처리방침 · Privacy Policy</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<h1>내약기록 개인정보처리방침</h1>
+<p class="meta">시행일 2026-12-04 · <a href="#en">English</a> · <a href="delete-account.html">계정·데이터 삭제 요청</a></p>
+<p>GeunWorks(이하 ‘운영자’)는 내약기록 · MedNote(app.geunworks.mednote, 이하 ‘앱’)를 제공하며 개인정보 보호법 등 관련 법령을 지킵니다. 이 방침은 이 앱에만 적용됩니다.</p>
+<p>앱은 내가 쓴 약과 주사를 스스로 기록하는 도구입니다. 진단, 처방, 투여량이나 다음 사용 시점을 정하지 않으며 의료 조언을 하지 않습니다.</p>
+
+<h2>1. 기본은 이 휴대폰에만 저장</h2>
+<ul>
+<li>기록은 이 휴대폰의 앱 전용 저장소(SQLite 데이터베이스)에 저장됩니다. 가입이나 로그인 없이 기록, 알림, 수량, 검색, PDF를 모두 쓸 수 있습니다.</li>
+<li>백업을 켜지 않으면 기록은 휴대폰 밖으로 나가지 않으며 운영자는 아무 기록도 받지 않습니다. 운영자는 자체 서버를 운영하지 않습니다.</li>
+<li>앱 데이터는 Android 자동 백업에서 제외됩니다.</li>
+<li>휴대폰 안의 데이터베이스는 앱이 따로 암호화하지 않습니다.</li>
+</ul>
+
+<h2>2. 처리하는 정보 항목과 목적</h2>
+<table>
+<tr><th>항목</th><th>목적</th><th>보관 위치와 기간</th></tr>
+<tr><td>기록: 약 이름·종류·단위, 사용 일시, 실제 사용 수량, 주사 부위, 메모, 확인한 수량과 받은 수량 이력, 보관 상태, 알림 설정, 기존 투여 계획, 진료일·질문·수령 예정</td><td>기록, 남은 수량 계산, 알림</td><td>이 휴대폰. 앱에서 지우거나 앱을 삭제할 때까지</td></tr>
+<tr><td>백업을 켠 경우: 위 기록 전체의 사본(기기별 스냅샷), Firebase 계정 ID, 기기마다 만든 임의 ID, 백업 번호·크기·해시·시각</td><td>새 휴대폰으로 기록 가져오기</td><td>Google Firebase. 계정·기록을 삭제할 때까지(백업을 끄기만 해서는 지워지지 않음)</td></tr>
+<tr><td>Google 계정을 연결한 경우: Google 계정의 이메일 주소와 이름 등 기본 프로필</td><td>앱을 다시 설치하거나 휴대폰을 바꿨을 때 같은 백업 찾기</td><td>Firebase 인증. 계정·기록을 삭제할 때까지</td></tr>
+<tr><td>삭제 표식: Firebase 계정 ID, 삭제 상태, 기기 임의 ID, 변경 시각(건강 기록 없음)</td><td>이미 삭제한 계정 아래로 백업이 다시 올라가지 않게 막기</td><td>Google Firebase. 기한 없이 보관</td></tr>
+<tr><td>플러스 구매 시: RevenueCat이 만든 임의 사용자 ID, Google Play 구매 정보(상품, 구매 토큰, 주문·환불 상태)</td><td>구매 확인, 구매 복원, 환불 반영</td><td>RevenueCat·Google. 각 회사의 방침과 법령에 따름</td></tr>
+</table>
+<p>앱은 위치, 연락처, 사진·카메라, 주민등록번호, 계좌·카드 번호를 수집하지 않으며 광고 ID를 쓰지 않습니다. 결제는 Google Play에서 처리되며 운영자는 카드 정보를 받지 않습니다.</p>
+
+<h2>3. 선택 백업</h2>
+<ul>
+<li>설정 → 백업·계정에서 내용을 확인하고 동의해야 백업이 켜집니다. 동의하기 전에는 Firebase를 시작하지 않고 건강 기록을 보내지 않습니다. 동의 안내가 바뀌면 새 안내를 확인할 때까지 백업을 멈춥니다.</li>
+<li>백업은 Google Firebase Authentication(익명 계정 또는 Google 계정)과 Cloud Firestore를 씁니다. 백업 본문은 서울 리전(asia-northeast3)에 저장됩니다.</li>
+<li>휴대폰마다 따로 보관하는 스냅샷이며, 여러 기기의 기록을 자동으로 합치지 않습니다. 백업 본문이 700 KiB를 넘으면 백업하지 않고 오류를 표시하며, 휴대폰의 기록은 그대로 둡니다.</li>
+<li>백업은 종단간 암호화가 아닙니다. 전송 중에는 암호화되고 Google Cloud의 기본 암호화로 저장되지만, Google과 Firebase 프로젝트 관리자인 운영자는 기술적으로 백업 내용에 접근할 수 있습니다.</li>
+<li>백업을 끄면 이 휴대폰에서 새로 보내는 것만 멈춥니다. 이미 시작한 전송은 끝날 수 있고, 기존 백업은 남습니다. 백업을 지우려면 ‘계정·기록 삭제’를 하세요.</li>
+<li>Google 계정 연결은 선택입니다. 연결하지 않고 앱을 지우거나 휴대폰을 바꾸면 같은 백업을 다시 찾기 어렵습니다. 이 경우 서버의 백업은 남지만 운영자는 누구의 것인지 알 수 없습니다.</li>
+<li>백업 요청이 정상 앱에서 온 것인지 확인하려고 Firebase App Check(Google Play Integrity)를 씁니다.</li>
+</ul>
+
+<h2>4. 처리 위탁과 국외 이전</h2>
+<table>
+<tr><th>받는 곳</th><th>내용과 목적</th><th>위치</th></tr>
+<tr><td>Google LLC — Cloud Firestore</td><td>백업 스냅샷, 계정 ID, 삭제 표식 — 백업 보관</td><td>대한민국 서울(asia-northeast3)</td></tr>
+<tr><td>Google LLC — Firebase Authentication</td><td>계정 ID, 연결한 Google 계정의 이메일·이름 — 로그인</td><td>Google 데이터센터(미국 등 국외)</td></tr>
+<tr><td>Google LLC — Firebase App Check, Play Integrity</td><td>앱과 기기의 무결성 확인 정보 — 백업 요청 보호</td><td>Google 데이터센터(미국 등 국외)</td></tr>
+<tr><td>Google LLC — Google Play 결제</td><td>주문·결제 정보 — 플러스 결제</td><td>Google 데이터센터(미국 등 국외)</td></tr>
+<tr><td>RevenueCat, Inc.(미국)</td><td>RevenueCat 임의 사용자 ID, Google Play 구매 정보 — 구매 확인·복원. 건강 기록은 보내지 않습니다.</td><td>미국</td></tr>
+</table>
+<ul>
+<li>이전 시기와 방법: 백업, 로그인, 구매 화면 사용 때 암호화된 네트워크(HTTPS)로 전송합니다.</li>
+<li>거부 방법과 효과: 백업을 켜지 않고 플러스 구매 화면을 열지 않으면 위 회사로 앱 정보가 전송되지 않습니다. 이 경우 백업과 플러스를 쓸 수 없지만 기록 기능은 모두 쓸 수 있습니다.</li>
+</ul>
+
+<h2>5. 제3자 제공·광고·분석</h2>
+<p>운영자는 개인정보를 판매하거나 제3자에게 제공하지 않습니다. 앱에는 광고 SDK, 분석·추적 SDK, 충돌 수집 SDK가 없습니다. 건강 기록은 결제 SDK에 보내지 않으며, 앱 로그에도 약 이름, 메모, 부위, 수량을 남기지 않습니다.</p>
+
+<h2>6. 알림과 위젯</h2>
+<ul>
+<li>알림과 잠금화면에는 약 이름과 용량을 넣지 않습니다.</li>
+<li>홈 화면 위젯(플러스)은 약 이름을 기본으로 숨기며, 사용자가 고르면 표시합니다.</li>
+<li>알림은 기록 화면을 열 뿐 사용 완료나 수량 차감을 자동으로 처리하지 않습니다.</li>
+</ul>
+
+<h2>7. 앱 권한</h2>
+<table>
+<tr><th>권한</th><th>쓰는 곳</th></tr>
+<tr><td>알림 보내기(POST_NOTIFICATIONS)</td><td>약별 알림, 수량 알림. 기능을 켤 때 요청</td></tr>
+<tr><td>정확한 알람(SCHEDULE_EXACT_ALARM)</td><td>정해진 시각에 알림. 거부해도 기록과 설정은 유지</td></tr>
+<tr><td>부팅 완료 수신(RECEIVE_BOOT_COMPLETED)</td><td>휴대폰을 다시 켠 뒤 알림 다시 예약</td></tr>
+<tr><td>인터넷, 네트워크 상태(INTERNET, ACCESS_NETWORK_STATE)</td><td>선택 백업, 구매 확인</td></tr>
+<tr><td>Google Play 결제(BILLING)</td><td>플러스 구매</td></tr>
+</table>
+<p>사용하는 라이브러리가 백그라운드 작업 실행과 Google 로그인 화면을 위해 기술 권한(WAKE_LOCK, FOREGROUND_SERVICE, USE_BIOMETRIC 등)을 추가합니다. 앱은 지문·얼굴 같은 생체 정보를 받거나 저장하지 않습니다.</p>
+
+<h2>8. 내보낸 파일</h2>
+<p>PDF와 원본 JSON 내보내기 파일은 사용자가 고른 위치에 저장되며 운영자에게 전송되지 않습니다. 파일을 다른 사람과 공유하면 그 사람이 내용을 볼 수 있습니다. 앱의 삭제 기능은 이미 내보낸 파일을 지우지 않습니다.</p>
+
+<h2>9. 보유 기간과 파기</h2>
+<ul>
+<li>휴대폰의 기록: 앱에서 지우거나 앱을 삭제하면 사라집니다. 운영자에게는 사본이 없습니다.</li>
+<li>백업과 Firebase 계정: 앱의 ‘계정·기록 삭제’로 이 계정의 모든 기기 백업, Firebase 앱 계정, 이 휴대폰의 기록을 차례로 지웁니다. Google 계정 자체는 지워지지 않습니다.</li>
+<li>삭제 표식: 다시 올라오는 백업을 막기 위해 건강 기록이 없는 최소 표식을 기한 없이 보관합니다.</li>
+<li>지워지지 않는 것: 다른 휴대폰에 있는 기록, 이미 내보낸 PDF·JSON 파일. 각 위치에서 직접 지워 주세요.</li>
+<li>구매 기록: Google Play와 RevenueCat이 각 회사의 방침과 법령에 따라 보관하며, 앱의 삭제 기능으로 지워지지 않습니다.</li>
+</ul>
+
+<h2>10. 아동</h2>
+<p>앱은 만 14세 미만(미국은 만 13세 미만) 아동을 대상으로 하지 않으며 나이를 묻지 않습니다. 보호자가 아동의 백업 삭제를 원하면 <a href="delete-account.html">계정·데이터 삭제 요청</a>과 같은 방법으로 요청할 수 있습니다.</p>
+
+<h2>11. 이용자의 권리</h2>
+<p>이용자는 언제든 개인정보 열람·정정·삭제·처리정지를 요구하고 동의를 철회할 수 있습니다. 앱에서 기록 보기와 원본 JSON 내보내기(열람), 기록 수정(정정), 백업 끄기(처리정지·동의 철회), 계정·기록 삭제(삭제)를 직접 할 수 있습니다. 앱을 쓸 수 없으면 <a href="delete-account.html">계정·데이터 삭제 요청</a> 페이지나 아래 이메일로 요청해 주세요. 받은 날부터 10일 안에 처리하고 회신합니다.</p>
+
+<h2>12. 안전성 확보 조치</h2>
+<ul>
+<li>앱과 Firebase 사이 통신은 HTTPS로 암호화합니다.</li>
+<li>서버 접근 규칙이 로그인한 본인의 계정 경로만 읽고 쓰게 하며, 형식·크기·백업 번호를 검사합니다.</li>
+<li>Firebase App Check로 백업 요청이 정상 앱에서 왔는지 확인합니다.</li>
+<li>휴대폰의 기록은 앱 전용 저장소에 두고 Android 자동 백업에서 제외합니다.</li>
+<li>구매는 서명이 확인된 응답만 인정합니다. 앱에는 RevenueCat 공개 키만 넣고 비밀 키는 넣지 않습니다.</li>
+</ul>
+
+<h2>13. 개인정보 보호책임자와 문의</h2>
+<p>GeunWorks · 개인정보 보호책임자 및 문의: <a href="mailto:mochahelp55@gmail.com">mochahelp55@gmail.com</a></p>
+<p>개인정보 침해 신고·상담: 개인정보침해신고센터(privacy.kisa.or.kr, 국번 없이 118), 개인정보분쟁조정위원회(www.kopico.go.kr, 1833-6972)</p>
+
+<h2>14. 방침 변경</h2>
+<p>이 방침을 바꾸면 시행 7일 전에 이 페이지에 알립니다. 이용자 권리에 중요한 변경은 30일 전에 알립니다.</p>
+
+<h1 id="en" lang="en" style="margin-top:48px">MedNote Privacy Policy</h1>
+<div lang="en">
+<p class="meta">Effective 2026-12-04 · <a href="delete-account.html#en">Delete your account and data</a></p>
+<p>GeunWorks (“we”) provides MedNote (app.geunworks.mednote, “the app”). This policy applies to this app only.</p>
+<p>The app is a tool for keeping your own record of the medicines and injections you use. It does not diagnose, prescribe, decide doses or when to take the next one, and it does not give medical advice.</p>
+
+<h2>1. By default, data stays on your phone</h2>
+<ul>
+<li>Records are stored in the app’s private storage on your phone (an SQLite database). You can use records, reminders, amounts, search and PDF without signing up or signing in.</li>
+<li>If you don’t turn on backup, your records never leave your phone and we receive nothing. We do not run a server of our own.</li>
+<li>App data is excluded from Android auto backup.</li>
+<li>The database on your phone is not separately encrypted by the app.</li>
+</ul>
+
+<h2>2. What we process and why</h2>
+<table>
+<tr><th>Data</th><th>Purpose</th><th>Where and how long</th></tr>
+<tr><td>Records: medication name, type and unit, time used, amount used, injection site, notes, checked and received amount history, archive status, reminder settings, older dose plans, visit dates, questions and expected pickups</td><td>Keeping records, calculating remaining amounts, reminders</td><td>Your phone, until you delete them in the app or uninstall the app</td></tr>
+<tr><td>If you turn on backup: a copy of all the records above (one snapshot per device), Firebase account ID, a random ID for each device, backup number, size, hash and time</td><td>Moving your records to a new phone</td><td>Google Firebase, until you delete your account and records (turning backup off does not delete it)</td></tr>
+<tr><td>If you link a Google account: basic profile such as the Google account email address and name</td><td>Finding the same backup after reinstalling or changing phones</td><td>Firebase Authentication, until you delete your account and records</td></tr>
+<tr><td>Deletion marker: Firebase account ID, deleted state, device random ID, time changed (no health records)</td><td>Preventing backups from being uploaded again under a deleted account</td><td>Google Firebase, kept with no end date</td></tr>
+<tr><td>If you buy Plus: a random user ID created by RevenueCat and Google Play purchase data (product, purchase token, order and refund status)</td><td>Verifying, restoring and refunding purchases</td><td>RevenueCat and Google, under their own policies and the law</td></tr>
+</table>
+<p>The app does not collect location, contacts, photos or camera, national ID, or bank or card numbers, and it does not use the advertising ID. Payments are handled by Google Play; we never receive card details.</p>
+
+<h2>3. Optional backup</h2>
+<ul>
+<li>Backup turns on only after you read the notice and agree in Settings → Backup and account. Before that, Firebase is not started and no health records are sent. If the notice changes, backup pauses until you review the new one.</li>
+<li>Backup uses Google Firebase Authentication (an anonymous account or your Google account) and Cloud Firestore. Backups are stored in the Seoul region (asia-northeast3).</li>
+<li>Each phone keeps its own snapshot; records from different devices are not merged. If a backup is larger than 700 KiB, it is not uploaded and an error is shown; the records on your phone stay.</li>
+<li>Backups are not end-to-end encrypted. They are encrypted in transit and stored with Google Cloud’s default encryption, but Google and we, as the Firebase project administrator, can technically access backup content.</li>
+<li>Turning backup off only stops new uploads from this phone. An upload already in progress may finish, and existing backups stay. To remove them, use “Delete account and records”.</li>
+<li>Linking a Google account is optional. Without it, the same backup is hard to find after you uninstall the app or change phones. In that case the backup stays on the server, but we cannot tell whose it is.</li>
+<li>Firebase App Check (Google Play Integrity) is used to check that backup requests come from the genuine app.</li>
+</ul>
+
+<h2>4. Service providers and international transfer</h2>
+<ul>
+<li>Google LLC — Cloud Firestore: backup snapshots, account ID, deletion marker. Stored in Seoul, Korea (asia-northeast3).</li>
+<li>Google LLC — Firebase Authentication: account ID, linked Google account email and name, for sign-in. Processed in Google data centers, including outside Korea (such as the United States).</li>
+<li>Google LLC — Firebase App Check and Play Integrity: app and device integrity signals, to protect backup requests. Google data centers, including outside Korea.</li>
+<li>Google LLC — Google Play billing: order and payment data for Plus. Google data centers, including outside Korea.</li>
+<li>RevenueCat, Inc. (United States): RevenueCat random user ID and Google Play purchase data, to verify and restore purchases. No health records are sent.</li>
+</ul>
+<p>Data is sent over encrypted connections (HTTPS) when you use backup, sign in or open the purchase screen. If you never turn on backup and never open the Plus purchase screen, the app sends nothing to these companies; you can still use all record features, but not backup or Plus.</p>
+
+<h2>5. Sharing, ads and analytics</h2>
+<p>We do not sell or share personal information. The app contains no ads SDK, no analytics or tracking SDK and no crash-reporting SDK. Health records are never sent to the billing SDK, and the app does not write medication names, notes, sites or amounts to its logs.</p>
+
+<h2>6. Notifications and widget</h2>
+<ul>
+<li>Notifications and the lock screen never show medication names or doses.</li>
+<li>The home screen widget (Plus) hides medication names by default; you can choose to show them.</li>
+<li>A reminder only opens the record screen. It never marks a dose as taken or reduces an amount by itself.</li>
+</ul>
+
+<h2>7. App permissions</h2>
+<table>
+<tr><th>Permission</th><th>Used for</th></tr>
+<tr><td>Notifications (POST_NOTIFICATIONS)</td><td>Medication reminders and low-amount alerts; asked when you turn them on</td></tr>
+<tr><td>Exact alarms (SCHEDULE_EXACT_ALARM)</td><td>Reminders at the set time; if denied, your records and settings stay</td></tr>
+<tr><td>Run at startup (RECEIVE_BOOT_COMPLETED)</td><td>Rescheduling reminders after the phone restarts</td></tr>
+<tr><td>Internet and network state (INTERNET, ACCESS_NETWORK_STATE)</td><td>Optional backup and purchase checks</td></tr>
+<tr><td>Google Play billing (BILLING)</td><td>Buying Plus</td></tr>
+</table>
+<p>Libraries the app uses add technical permissions for background work and the Google sign-in screen (such as WAKE_LOCK, FOREGROUND_SERVICE and USE_BIOMETRIC). The app does not receive or store fingerprint, face or other biometric data.</p>
+
+<h2>8. Exported files</h2>
+<p>PDF and raw JSON exports are saved where you choose and are never sent to us. Anyone you share a file with can read it. Deleting in the app does not remove files you have already exported.</p>
+
+<h2>9. Retention and deletion</h2>
+<ul>
+<li>Records on your phone: removed when you delete them in the app or uninstall the app. We hold no copy.</li>
+<li>Backups and Firebase account: “Delete account and records” in the app deletes all device backups for the account, the Firebase app account and the records on this phone, in that order. Your Google account itself is not deleted.</li>
+<li>Deletion marker: a minimal marker with no health records is kept with no end date to block re-uploads.</li>
+<li>Not deleted: records on other phones and PDF or JSON files you exported. Delete them where they are.</li>
+<li>Purchase records: kept by Google Play and RevenueCat under their own policies and the law; the app’s deletion does not remove them.</li>
+</ul>
+
+<h2>10. Children</h2>
+<p>The app is not directed to children under 14 in Korea or under 13 in the United States, and it does not ask for age. A parent or guardian who wants a child’s backup deleted can ask in the same way as an <a href="delete-account.html#en">account deletion request</a>.</p>
+
+<h2>11. Your rights</h2>
+<p>You can access, correct or delete your data, restrict processing, or withdraw consent at any time. In the app you can view records and export raw JSON (access), edit records (correction), turn backup off (restriction and withdrawal of consent), and delete your account and records (deletion). If you cannot use the app, use the <a href="delete-account.html#en">deletion request</a> page or email us. We respond within 10 days.</p>
+
+<h2>12. Security</h2>
+<p>Traffic between the app and Firebase is encrypted with HTTPS. Server rules let only the signed-in owner read and write their own account path and check format, size and backup number. Firebase App Check checks that backup requests come from the genuine app. Records on your phone stay in app-private storage and are excluded from Android auto backup. Only signed purchase responses are accepted; the app contains only RevenueCat’s public key, never a secret key.</p>
+
+<h2>13. Contact</h2>
+<p>GeunWorks · Privacy contact: <a href="mailto:mochahelp55@gmail.com">mochahelp55@gmail.com</a></p>
+
+<h2>14. Changes</h2>
+<p>We will post changes on this page 7 days before they take effect, or 30 days before for important changes.</p>
+</div>
+</main>
+</body>
+</html>
