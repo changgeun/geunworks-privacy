@@ -28,13 +28,13 @@
 <ul>
 <li>제목: 계정 삭제 요청</li>
 <li>앱 이름: 도담수첩</li>
-<li>가입한 이메일 주소와 로그인 아이디. 그 이메일 주소에서 보내면 본인 확인이 가장 빠릅니다.</li>
+<li>가입한 이메일 주소(로그인 아이디). 그 이메일 주소에서 보내면 본인 확인이 가장 빠릅니다.</li>
 </ul>
 <p>받은 날부터 10일 안에 그 계정을 삭제하고 결과를 회신합니다. 가족 소유자라면 가족 수첩도 함께 삭제합니다.</p>
 
 <h2>삭제되는 것과 남는 것</h2>
 <ul>
-<li>삭제: 가족 수첩 삭제 시 암호화된 가족 수첩, 보관 중인 이전 판(최대 3개), 기기·초대 정보. 계정 삭제 시 계정 정보(로그인 아이디, 이메일 해시 식별값, 표시 이름, 비밀번호 확인값)와 로그인 세션. 모두 즉시 물리 삭제입니다.</li>
+<li>삭제: 가족 수첩 삭제 시 암호화된 가족 수첩, 보관 중인 이전 판(최대 3개), 기기·초대 정보. 계정 삭제 시 계정 정보(이메일 해시 식별값, 표시 이름, 비밀번호 확인값, 동의 기록)와 로그인 세션. 모두 즉시 물리 삭제입니다.</li>
 <li>남는 것: 다른 기기에 이미 받아 둔 수첩 사본, 직접 내보낸 JSON·PDF 파일. 각 위치에서 직접 지워 주세요.</li>
 <li>서버 자체 기록에는 로그인 실패·오류 때의 경로, 처리 결과 코드, 시간, 해시된 계정 식별값, IP가 남을 수 있고 수첩 내용·이메일은 없습니다. 호스팅 업체(Cloudflare)가 자체 접속 기록을 따로 보관할 수 있으며 이는 이 삭제로 지워지지 않을 수 있습니다.</li>
 <li>가족 소유자가 아닌 보호자가 계정만 삭제하면 가족 수첩은 남고, 그 보호자의 계정과 기기 연결만 사라집니다.</li>
@@ -57,11 +57,11 @@
 </ul>
 
 <h2>If you cannot use the app</h2>
-<p>Email <a href="mailto:mochahelp55@gmail.com?subject=Account%20deletion%20request">mochahelp55@gmail.com</a> with the subject “Account deletion request”, the app name (Dodam Sucheop) and the email address and sign-in ID you signed up with. Sending from that address is the fastest way to verify you. We delete the account and reply within 10 days. If you are a family owner, the family notebook is deleted as well.</p>
+<p>Email <a href="mailto:mochahelp55@gmail.com?subject=Account%20deletion%20request">mochahelp55@gmail.com</a> with the subject “Account deletion request”, the app name (Dodam Sucheop) and the email address you signed up with (your sign-in ID). Sending from that address is the fastest way to verify you. We delete the account and reply within 10 days. If you are a family owner, the family notebook is deleted as well.</p>
 
 <h2>What is deleted and what is kept</h2>
 <ul>
-<li>Deleted: when a family notebook is deleted, the encrypted family notebook, the stored previous versions (up to 3), and its device and invite records. When an account is deleted, the account data (sign-in ID, hash-derived identifier, display name, password proof) and sign-in sessions. All are physically deleted immediately.</li>
+<li>Deleted: when a family notebook is deleted, the encrypted family notebook, the stored previous versions (up to 3), and its device and invite records. When an account is deleted, the account data (hash-derived identifier, display name, password proof, consent record) and sign-in sessions. All are physically deleted immediately.</li>
 <li>Kept: notebook copies already on other devices and JSON or PDF files you exported. Delete them where they are.</li>
 <li>The server’s own records may keep the route, result code, time, hashed account identifier and IP address for failed sign-ins and errors, never notebook content or emails. The hosting provider (Cloudflare) may keep its own access logs separately, which this deletion may not remove.</li>
 <li>If a guardian who is not the family owner deletes only their account, the family notebook stays; only that guardian’s account and device link are removed.</li>

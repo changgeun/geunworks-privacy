@@ -9,19 +9,29 @@
 <body>
 <main>
 <h1>도담수첩 개인정보처리방침</h1>
-<p class="meta">시행일 2026-12-06 · <a href="#en">English</a> · <a href="delete-account.html">계정·데이터 삭제 안내</a></p>
+<p class="meta">시행일 2026-12-06 · <a href="#en">English</a> · <a href="terms.html">이용약관</a> · <a href="delete-account.html">계정·데이터 삭제 안내</a></p>
 <p>GeunWorks(이하 ‘운영자’)는 도담수첩(이하 ‘앱’)을 제공하며 개인정보 보호법 등 관련 법령을 지킵니다. 이 방침은 이 앱과 웹 수첩에만 적용됩니다.</p>
 <p>앱은 보호자가 아기의 생활 기록, 접종·검진 일정, 성장, 병원 방문 준비를 직접 기록하는 가족 건강수첩입니다. 서비스 이용자는 보호자이며, 아이의 정보는 보호자가 입력합니다. 앱은 진단이나 의료 조언을 하지 않습니다.</p>
 
 <h2>1. 처리하는 정보 항목과 목적</h2>
 <table>
 <tr><th>항목</th><th>목적</th><th>보관 위치와 기간</th></tr>
-<tr><td>계정: 로그인 아이디(서버에 그대로 저장), 이메일 주소(서버에는 해시로 만든 식별값만 저장하고 이메일 원문은 저장하지 않음), 보호자 표시 이름, 비밀번호로 계산한 확인값(비밀번호 자체는 보내지도 저장하지도 않음)</td><td>가입, 로그인, 가족 구성원 구분</td><td>Cloudflare 서버. 계정을 삭제할 때까지</td></tr>
+<tr><td>계정(필수): 이메일 주소(로그인 아이디로 씀. 서버에는 해시로 만든 식별값만 저장하고 이메일 원문은 저장하지 않음), 보호자 표시 이름, 비밀번호로 계산한 확인값(비밀번호 자체는 보내지도 저장하지도 않음)</td><td>가입, 로그인, 가족 구성원 구분</td><td>Cloudflare 서버. 계정을 삭제할 때까지</td></tr>
+<tr><td>동의 기록(필수): 가입 때 동의한 항목(이용약관, 개인정보 수집·이용, 만 14세 이상, 아이 건강 기록 처리), 동의한 약관의 판(시행일), 동의 시각</td><td>동의를 받았다는 사실의 확인</td><td>Cloudflare 서버. 계정을 삭제할 때까지</td></tr>
 <tr><td>가족 수첩: 아이 프로필, 생활 기록, 일정, 성장, 재고 등 수첩 전체. 기기에서 암호화한 암호문으로만 서버에 올라가며, 운영자는 복호화할 수 없어 읽을 수 없음. 서버에는 현재 판과 직전 판 최대 3개가 함께 보관됨</td><td>가족 기기 사이 동기화, 이전 판으로 되돌리기</td><td>Cloudflare 서버. 가족 또는 계정을 삭제할 때까지(가족 키를 교체해도 이전 판은 지움)</td></tr>
 <tr><td>기기·로그인 식별값: 로그인 세션 값과 기기 값(서버에는 해시로만 저장), 초대 링크 값(해시), 가족 연결 복구용 암호문</td><td>로그인 유지, 기기별 권한 확인, 보호자 초대</td><td>Cloudflare 서버. 로그아웃·삭제할 때까지. 7일 동안 쓰지 않으면 로그인이 끊김</td></tr>
 <tr><td>서버 자체 기록: 로그인 실패·오류 때의 요청 경로, 처리 결과 코드, 오류 이름, 소요 시간, 해시된 계정 식별값, IP 주소(해당하는 경우). 로그인 시도 제한을 위한 해시된 IP와 시도 횟수</td><td>오류 확인, 로그인 시도 제한 등 보안</td><td>Cloudflare 서버 로그. 시도 횟수 기록은 15분 뒤 지움. 이메일, 비밀번호, 토큰, 수첩 내용은 남기지 않음. 호스팅 업체(Cloudflare)가 자체 접속 기록을 따로 보관할 수 있음</td></tr>
 </table>
 <p>앱은 위치, 연락처, 카메라, 주민등록번호, 계좌·카드 번호를 수집하지 않으며 광고 ID를 쓰지 않습니다. 광고·분석·추적 SDK가 없습니다.</p>
+<p>가입할 때 위 필수 항목과 아래 민감정보 처리에 각각 동의를 받습니다. 동의하지 않으면 가입할 수 없으며, 이 서비스는 계정이 있어야 쓸 수 있습니다.</p>
+
+<h2 id="health">1-1. 민감정보(아이 건강 기록)의 처리</h2>
+<ul>
+<li>항목: 보호자가 수첩에 입력하는 아이의 건강 관련 기록(예방접종·영유아검진 일정과 실시 기록, 체온, 투약, 성장 측정, 병원 방문 메모 등).</li>
+<li>목적: 보호자가 기록·확인하고, 보호자가 초대한 다른 보호자의 기기와 동기화하기 위해서입니다.</li>
+<li>처리 방법: 기기에서 암호화한 암호문으로만 서버(Cloudflare)에 보관되며, 운영자와 Cloudflare는 내용을 읽을 수 없습니다. 보유 기간은 1절의 가족 수첩과 같습니다.</li>
+<li>동의: 가입할 때 다른 항목과 따로 동의를 받습니다. 동의하지 않으면 가입할 수 없습니다. 가족 수첩 삭제나 계정 삭제로 언제든 동의를 철회할 수 있습니다.</li>
+</ul>
 
 <h2>2. 이 기기의 사본</h2>
 <ul>
@@ -31,7 +41,7 @@
 </ul>
 
 <h2>3. 기기 암호화</h2>
-<p>수첩 내용은 기기에서 AES-GCM으로 암호화한 뒤 서버로 보냅니다. 암호화 키는 가족의 기기와 초대받은 보호자에게만 전달되며 운영자와 Cloudflare는 키를 갖지 않습니다. 따라서 운영자는 아이의 기록을 읽을 수 없습니다. 로그인 아이디·이메일·표시 이름·로그인 실패·오류 기록 같은 계정 정보는 위 표의 범위에서 운영자가 확인할 수 있습니다. 비밀번호를 잊으면 복구할 방법이 없습니다.</p>
+<p>수첩 내용은 기기에서 AES-GCM으로 암호화한 뒤 서버로 보냅니다. 암호화 키는 가족의 기기와 초대받은 보호자에게만 전달되며 운영자와 Cloudflare는 키를 갖지 않습니다. 따라서 운영자는 아이의 기록을 읽을 수 없습니다. 이메일 해시 식별값·표시 이름·동의 기록·로그인 실패·오류 기록 같은 계정 정보는 위 표의 범위에서 운영자가 확인할 수 있습니다. 비밀번호를 잊으면 복구할 방법이 없습니다.</p>
 
 <h2>4. 처리 위탁과 국외 이전</h2>
 <table>
@@ -49,14 +59,14 @@
 <h2>6. 보유 기간과 파기</h2>
 <ul>
 <li>가족 수첩 삭제: 가족 소유자가 앱에서 가족 수첩을 삭제하면 그 가족의 수첩과 보관 중인 이전 판(최대 3개), 기기·초대 정보를 서버에서 즉시 물리 삭제합니다.</li>
-<li>계정 삭제: 보호자가 계정을 삭제하면 계정 정보(로그인 아이디, 이메일 해시 식별값, 표시 이름, 비밀번호 확인값)와 로그인 세션을 즉시 물리 삭제합니다. 가족 수첩이 남은 소유자는 가족을 먼저 삭제해야 합니다.</li>
+<li>계정 삭제: 보호자가 계정을 삭제하면 계정 정보(이메일 해시 식별값, 표시 이름, 비밀번호 확인값, 동의 기록)와 로그인 세션을 즉시 물리 삭제합니다. 가족 수첩이 남은 소유자는 가족을 먼저 삭제해야 합니다.</li>
 <li>세션: 7일 동안 쓰지 않으면 만료됩니다.</li>
 <li>서버 자체 기록: 로그인 실패·오류 때의 해시된 식별값과 IP만 포함하며 수첩 내용·이메일은 없습니다. 호스팅 업체(Cloudflare)의 자체 접속 기록은 별도로 보관될 수 있습니다.</li>
 <li>지워지지 않는 것: 다른 기기에 이미 받아 둔 사본, 직접 내보낸 JSON·PDF 파일. 각 위치에서 직접 지워 주세요.</li>
 </ul>
 
 <h2>7. 아동</h2>
-<p>앱은 보호자를 위한 서비스이며 아동이 직접 가입하거나 쓰도록 만들지 않았습니다. 아이의 이름, 생일, 건강 기록은 보호자가 입력하며, 그 내용은 기기에서 암호화되어 운영자가 읽을 수 없습니다. 아이 정보의 삭제는 보호자가 가족 수첩 삭제 또는 계정 삭제로 직접 할 수 있습니다.</p>
+<p>앱은 보호자를 위한 서비스이며 아동이 직접 가입하거나 쓰도록 만들지 않았습니다. 만 14세 미만은 가입할 수 없으며, 가입할 때 만 14세 이상인지 확인합니다. 아이의 이름, 생일, 건강 기록은 보호자가 입력하며, 그 내용은 기기에서 암호화되어 운영자가 읽을 수 없습니다. 아이 정보의 삭제는 보호자가 가족 수첩 삭제 또는 계정 삭제로 직접 할 수 있습니다.</p>
 
 <h2>8. 이용자의 권리</h2>
 <p>이용자는 언제든 개인정보 열람·정정·삭제·처리정지를 요구하고 동의를 철회할 수 있습니다. 앱에서 수첩 보기와 JSON 내보내기(열람), 기록 수정(정정), 가족 수첩 삭제와 계정 삭제(삭제·동의 철회)를 직접 할 수 있습니다. 앱을 쓸 수 없으면 <a href="delete-account.html">계정·데이터 삭제 안내</a> 페이지나 아래 이메일로 요청해 주세요. 받은 날부터 10일 안에 처리하고 회신합니다.</p>
@@ -79,19 +89,29 @@
 
 <h1 id="en" lang="en" style="margin-top:48px">Dodam Sucheop Privacy Policy</h1>
 <div lang="en">
-<p class="meta">Effective 2026-12-06 · <a href="delete-account.html#en">Delete your account and data</a></p>
+<p class="meta">Effective 2026-12-06 · <a href="terms.html#en">Terms of Service</a> · <a href="delete-account.html#en">Delete your account and data</a></p>
 <p>GeunWorks (“we”) provides Dodam Sucheop (“the app”). This policy applies to this app and its web notebook only.</p>
 <p>The app is a family health notebook in which guardians record a baby’s daily care, vaccination and checkup schedule, growth and hospital-visit preparation. The service is for guardians; a guardian enters the child’s information. The app does not diagnose or give medical advice.</p>
 
 <h2>1. What we process and why</h2>
 <table>
 <tr><th>Data</th><th>Purpose</th><th>Where and how long</th></tr>
-<tr><td>Account: sign-in ID (stored as entered), email address (the server stores only a hash-derived identifier, not the email itself), guardian display name, and a proof computed from your password (the password itself is never sent or stored)</td><td>Sign-up, sign-in, telling family members apart</td><td>Cloudflare servers, until you delete your account</td></tr>
+<tr><td>Account (required): email address (used as your sign-in ID; the server stores only a hash-derived identifier, not the email itself), guardian display name, and a proof computed from your password (the password itself is never sent or stored)</td><td>Sign-up, sign-in, telling family members apart</td><td>Cloudflare servers, until you delete your account</td></tr>
+<tr><td>Consent record (required): the items you agreed to at sign-up (Terms of Service, collection and use of personal information, being 14 or older, processing of the child’s health records), the version (effective date) of the documents, and the time you agreed</td><td>Proving that consent was given</td><td>Cloudflare servers, until you delete your account</td></tr>
 <tr><td>Family notebook: child profiles, daily records, schedules, growth, supplies and the rest of the notebook. It is uploaded only as ciphertext encrypted on your device, so we cannot decrypt or read it. The server keeps the current version plus up to 3 previous versions</td><td>Syncing between family devices, restoring an earlier version</td><td>Cloudflare servers, until you delete the family notebook or account (previous versions are also removed when the family key is replaced)</td></tr>
 <tr><td>Sign-in and device identifiers: session value and device value (stored only as hashes), invite link value (hashed), and encrypted data for reconnecting a family</td><td>Staying signed in, checking permissions per device, inviting guardians</td><td>Cloudflare servers, until you sign out or delete. Sessions end after 7 days of not being used</td></tr>
 <tr><td>Server’s own records: request path, result code, error name, duration, hashed account identifier and IP address (where applicable) for failed sign-ins and errors; hashed IP address and attempt count for sign-in attempt limits</td><td>Troubleshooting and security such as sign-in attempt limits</td><td>Cloudflare server logs. Attempt counts are removed after 15 minutes. We never log emails, passwords, tokens or notebook contents. The hosting provider (Cloudflare) may keep its own access logs separately</td></tr>
 </table>
 <p>The app does not collect location, contacts, camera, national ID, or bank or card numbers, and it does not use the advertising ID. It has no ads, analytics or tracking SDK.</p>
+<p>At sign-up we ask for consent to the required items above and, separately, to the processing of sensitive information below. You cannot sign up without it, and the service requires an account.</p>
+
+<h2>1-1. Sensitive information (the child’s health records)</h2>
+<ul>
+<li>What: health-related records a guardian enters for the child (vaccination and checkup schedules and results, temperature, medication, growth measurements, hospital-visit notes, and similar).</li>
+<li>Why: so guardians can record and review them and sync them with the devices of guardians they invite.</li>
+<li>How: they are kept on the server (Cloudflare) only as ciphertext encrypted on your device; we and Cloudflare cannot read them. They are kept as long as the family notebook in section 1.</li>
+<li>Consent: asked separately from the other items at sign-up. You cannot sign up without it. You can withdraw it at any time by deleting the family notebook or your account.</li>
+</ul>
 
 <h2>2. Copy on your device</h2>
 <ul>
@@ -101,7 +121,7 @@
 </ul>
 
 <h2>3. Device-side encryption</h2>
-<p>The notebook is encrypted on your device with AES-GCM before it is sent. The key is shared only with the family’s devices and invited guardians; we and Cloudflare do not hold it. We therefore cannot read your child’s records. Account details such as sign-in ID, email, display name and records of failed sign-ins and errors are visible to us within the scope of the table above. If you forget your password, it cannot be recovered.</p>
+<p>The notebook is encrypted on your device with AES-GCM before it is sent. The key is shared only with the family’s devices and invited guardians; we and Cloudflare do not hold it. We therefore cannot read your child’s records. Account details such as the hash-derived email identifier, display name, consent record and records of failed sign-ins and errors are visible to us within the scope of the table above. If you forget your password, it cannot be recovered.</p>
 
 <h2>4. Service provider and international transfer</h2>
 <ul>
@@ -116,14 +136,14 @@
 <h2>6. Retention and deletion</h2>
 <ul>
 <li>Deleting a family notebook: when the family owner deletes the family notebook in the app, we immediately and physically delete its notebook, the stored previous versions (up to 3), and its device and invite records from the server.</li>
-<li>Deleting an account: when a guardian deletes their account, we immediately and physically delete the account data (sign-in ID, hash-derived identifier, display name, password proof) and sign-in sessions. An owner who still has a family notebook must delete it first.</li>
+<li>Deleting an account: when a guardian deletes their account, we immediately and physically delete the account data (hash-derived identifier, display name, password proof, consent record) and sign-in sessions. An owner who still has a family notebook must delete it first.</li>
 <li>Sessions expire after 7 days of not being used.</li>
 <li>The server’s own records contain only hashed identifiers and IP addresses for failed sign-ins and errors, never notebook content or emails. Cloudflare’s own access logs may be kept separately.</li>
 <li>Not deleted: copies already on other devices and JSON or PDF files you exported. Delete them where they are.</li>
 </ul>
 
 <h2>7. Children</h2>
-<p>The app is a service for guardians and is not built for children to sign up or use. A guardian enters the child’s name, birthday and health records, and that content is encrypted on the device so we cannot read it. A guardian can remove the child’s information at any time by deleting the family notebook or the account.</p>
+<p>The app is a service for guardians and is not built for children to sign up or use. People under 14 cannot sign up; we ask you to confirm you are 14 or older at sign-up. A guardian enters the child’s name, birthday and health records, and that content is encrypted on the device so we cannot read it. A guardian can remove the child’s information at any time by deleting the family notebook or the account.</p>
 
 <h2>8. Your rights</h2>
 <p>You can access, correct or delete your data, restrict processing, or withdraw consent at any time. In the app you can view the notebook and export JSON (access), edit records (correction), and delete the family notebook or your account (deletion and withdrawal of consent). If you cannot use the app, use the <a href="delete-account.html#en">deletion guide</a> page or email us. We respond within 10 days.</p>
