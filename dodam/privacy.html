@@ -19,6 +19,7 @@
 <tr><td>계정(필수): 이메일 주소(로그인 아이디로 씀. 서버에는 해시로 만든 식별값만 저장하고 이메일 원문은 저장하지 않음), 보호자 표시 이름, 비밀번호로 계산한 확인값(비밀번호 자체는 보내지도 저장하지도 않음)</td><td>가입, 로그인, 가족 구성원 구분</td><td>Cloudflare 서버. 계정을 삭제할 때까지</td></tr>
 <tr><td>동의 기록(필수): 가입 때 동의한 항목(이용약관, 개인정보 수집·이용, 만 14세 이상, 아이 건강 기록 처리), 동의한 약관의 판(시행일), 동의 시각</td><td>동의를 받았다는 사실의 확인</td><td>Cloudflare 서버. 계정을 삭제할 때까지</td></tr>
 <tr><td>가족 수첩: 아이 프로필, 생활 기록, 일정, 성장, 재고 등 수첩 전체. 기기에서 암호화한 암호문으로만 서버에 올라가며, 운영자는 복호화할 수 없어 읽을 수 없음. 서버에는 현재 판과 직전 판 최대 3개가 함께 보관됨</td><td>가족 기기 사이 동기화, 이전 판으로 되돌리기</td><td>Cloudflare 서버. 가족 또는 계정을 삭제할 때까지(가족 키를 교체해도 이전 판은 지움)</td></tr>
+<tr><td>가입 메일 인증: 가입 대기 정보(이메일 해시 식별값, 표시 이름, 비밀번호 확인값, 가입 링크 값의 해시)와 가입 링크 메일(받는 메일 주소, 안내 문구)</td><td>가입한 사람이 그 메일 주소의 주인인지 확인</td><td>대기 정보는 Cloudflare 서버에 두고 링크를 누르거나 30분이 지나면 지움. 메일은 Google(Gmail)로 보내며, 보낸 메일은 운영자의 Gmail 보낸편지함에 남고 운영자가 정기적으로 지움</td></tr>
 <tr><td>기기·로그인 식별값: 로그인 세션 값과 기기 값(서버에는 해시로만 저장), 초대 링크 값(해시), 가족 연결 복구용 암호문</td><td>로그인 유지, 기기별 권한 확인, 보호자 초대</td><td>Cloudflare 서버. 로그아웃·삭제할 때까지. 7일 동안 쓰지 않으면 로그인이 끊김</td></tr>
 <tr><td>서버 자체 기록: 로그인 실패·오류 때의 요청 경로, 처리 결과 코드, 오류 이름, 소요 시간, 해시된 계정 식별값, IP 주소(해당하는 경우). 로그인 시도 제한을 위한 해시된 IP와 시도 횟수</td><td>오류 확인, 로그인 시도 제한 등 보안</td><td>Cloudflare 서버 로그. 시도 횟수 기록은 15분 뒤 지움. 이메일, 비밀번호, 토큰, 수첩 내용은 남기지 않음. 호스팅 업체(Cloudflare)가 자체 접속 기록을 따로 보관할 수 있음</td></tr>
 </table>
@@ -47,9 +48,10 @@
 <table>
 <tr><th>받는 곳</th><th>내용과 목적</th><th>위치</th></tr>
 <tr><td>Cloudflare, Inc.(Workers, D1)</td><td>1절의 서버 보관 항목 전부(계정, 암호화된 수첩, 세션·기기 값, 로그인 실패·오류 기록) — 서비스 운영과 데이터 저장</td><td>Cloudflare 데이터센터. 대한민국 밖(미국 등)에서 처리·저장될 수 있음</td></tr>
+<tr><td>Google LLC(Gmail)</td><td>가입 인증 메일의 받는 메일 주소와 메일 내용 — 가입 링크 메일 발송</td><td>Google 데이터센터. 대한민국 밖(미국 등)에서 처리·저장될 수 있음</td></tr>
 </table>
 <ul>
-<li>이전 시기와 방법: 가입, 로그인, 동기화 때 암호화된 네트워크(HTTPS)로 전송합니다.</li>
+<li>이전 시기와 방법: 가입, 로그인, 동기화 때 암호화된 네트워크(HTTPS)로 전송합니다. 가입 인증 메일은 가입할 때 암호화된 연결(TLS)로 Google에 보냅니다.</li>
 <li>거부 방법과 효과: 국외 이전을 원하지 않으면 가입하지 않거나 계정을 삭제해야 합니다. 이 서비스는 계정이 있어야 쓸 수 있습니다.</li>
 </ul>
 
@@ -99,6 +101,7 @@
 <tr><td>Account (required): email address (used as your sign-in ID; the server stores only a hash-derived identifier, not the email itself), guardian display name, and a proof computed from your password (the password itself is never sent or stored)</td><td>Sign-up, sign-in, telling family members apart</td><td>Cloudflare servers, until you delete your account</td></tr>
 <tr><td>Consent record (required): the items you agreed to at sign-up (Terms of Service, collection and use of personal information, being 14 or older, processing of the child’s health records), the version (effective date) of the documents, and the time you agreed</td><td>Proving that consent was given</td><td>Cloudflare servers, until you delete your account</td></tr>
 <tr><td>Family notebook: child profiles, daily records, schedules, growth, supplies and the rest of the notebook. It is uploaded only as ciphertext encrypted on your device, so we cannot decrypt or read it. The server keeps the current version plus up to 3 previous versions</td><td>Syncing between family devices, restoring an earlier version</td><td>Cloudflare servers, until you delete the family notebook or account (previous versions are also removed when the family key is replaced)</td></tr>
+<tr><td>Sign-up email verification: pending sign-up data (hash-derived email identifier, display name, password proof, hash of the sign-up link) and the sign-up link email (recipient address and message)</td><td>Confirming that the person signing up owns the email address</td><td>Pending data is kept on Cloudflare servers and removed when the link is used or after 30 minutes. The email is sent through Google (Gmail); sent messages remain in our Gmail Sent folder and we delete them regularly</td></tr>
 <tr><td>Sign-in and device identifiers: session value and device value (stored only as hashes), invite link value (hashed), and encrypted data for reconnecting a family</td><td>Staying signed in, checking permissions per device, inviting guardians</td><td>Cloudflare servers, until you sign out or delete. Sessions end after 7 days of not being used</td></tr>
 <tr><td>Server’s own records: request path, result code, error name, duration, hashed account identifier and IP address (where applicable) for failed sign-ins and errors; hashed IP address and attempt count for sign-in attempt limits</td><td>Troubleshooting and security such as sign-in attempt limits</td><td>Cloudflare server logs. Attempt counts are removed after 15 minutes. We never log emails, passwords, tokens or notebook contents. The hosting provider (Cloudflare) may keep its own access logs separately</td></tr>
 </table>
@@ -125,6 +128,7 @@
 
 <h2>4. Service provider and international transfer</h2>
 <ul>
+<li>Google LLC (Gmail): the recipient address and content of sign-up verification emails, for sending them. Data may be processed and stored in Google data centers outside Korea (such as the United States).</li>
 <li>Cloudflare, Inc. (Workers, D1): all server-held data in section 1 (account, encrypted notebook, session and device values, records of failed sign-ins and errors), for running the service and storing data. Data may be processed and stored in Cloudflare data centers outside Korea (such as the United States).</li>
 <li>Data is sent over encrypted connections (HTTPS) when you sign up, sign in or sync.</li>
 <li>If you do not want an overseas transfer, do not sign up or delete your account. The service requires an account.</li>
