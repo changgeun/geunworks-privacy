@@ -9,19 +9,21 @@
 <body>
 <main>
 <h1>GeunWorks 개인정보처리방침</h1>
-<p class="meta">시행일 2026-11-26 · <a href="#en">English</a> · <a href="terms.html">이용약관</a> · <a href="delete-account.html">계정 삭제 요청</a></p>
-<p>GeunWorks(이하 ‘운영자’)는 아래 앱(이하 ‘앱’)을 제공하며 개인정보 보호법 등 관련 법령을 지킵니다. 이 방침은 다섯 앱에 공통으로 적용됩니다.</p>
+<p class="meta">시행일 2026-12-15 (2026-12-08 고지) · <a href="#en">English</a> · <a href="terms.html">이용약관</a> · <a href="delete-account.html">계정 삭제 요청</a></p>
+<p>GeunWorks(이하 ‘운영자’)는 아래 앱(이하 ‘앱’)을 제공하며 개인정보 보호법 등 관련 법령을 지킵니다. 이 방침은 여섯 앱에 공통으로 적용됩니다.</p>
 <ul>
 <li>팩마진 · PackMargin (app.geunworks.packmargin)</li>
 <li>리스닙 · LeaseNib (app.geunworks.leasenib)</li>
 <li>모우큐 · MowCue (app.geunworks.mowcue)</li>
 <li>벤드토트 · VendTote (app.geunworks.vendtote)</li>
 <li>트레드빈 · TreadBin (app.geunworks.treadbin)</li>
+<li>오도데이 · OdoDay (app.geunworks.ododay)</li>
 </ul>
 
 <h2>1. 두 가지 사용 방식</h2>
 <ul>
 <li><b>로그인 없이 사용(기기 모드):</b> 입력한 정보는 이 기기의 앱 전용 저장소에만 저장됩니다. 운영자는 아무 정보도 받지 않습니다.</li>
+<li><b>오도데이(OdoDay):</b> 로그인 없이 쓰면 차량, 주행거리 기록, 교체 기록, 규격 메모, 알림 기록이 이 기기에만 저장되며 서버로 전송되지 않습니다. 계정으로 로그인해도 차량 정보는 서버로 보내지 않고, 계정 모드에서 서버에 저장되는 정보는 2절의 계정 정보·생년월·동의 기록·사용 중인 GeunWorks 앱 목록뿐입니다. 교체 알림은 기기 안에서만 예약·표시하며 푸시 서버를 쓰지 않습니다.</li>
 <li><b>계정으로 사용(계정 모드):</b> 회원가입하거나 작업공간에 초대받으면, 여러 기기와 구성원이 같은 데이터를 보도록 2절의 정보를 서버(Google Firebase)에 저장합니다.</li>
 </ul>
 
@@ -70,7 +72,7 @@
 <li>전송 구간 암호화(TLS)와 저장 데이터 암호화(Google Cloud 기본 암호화)</li>
 <li>작업공간 구성원만 데이터를 읽고, 역할에 따라 쓰기를 제한하는 서버 접근 규칙</li>
 <li>비밀번호는 Firebase Authentication이 처리하며 운영자는 보거나 저장하지 않습니다</li>
-<li>기기 모드 데이터는 Android 클라우드 백업에서 제외하고, 사용자 백업 파일은 사용자가 정한 비밀번호로 암호화(AES-256-GCM)합니다</li>
+<li>기기 모드 데이터는 Android 클라우드 백업에서 제외하고(오도데이는 예외로, Android 자동 백업이 앱의 기기 내 데이터베이스·설정을 이용자의 Google 기기 백업에 포함할 수 있으며 운영자는 이에 접근할 수 없습니다), 사용자 백업 파일은 사용자가 정한 비밀번호로 암호화(AES-256-GCM)합니다</li>
 </ul>
 
 <h2>10. 개인정보 보호책임자와 문의</h2>
@@ -79,15 +81,16 @@
 
 <h2>11. 방침 변경</h2>
 <p>방침을 바꾸면 시행 7일 전(이용자에게 불리한 변경은 30일 전)부터 이 페이지와 앱에서 알립니다.</p>
-<p class="meta">2026-11-26 수정: 동의 기록 보유 기간을 실제 동작(탈퇴 시 삭제)에 맞춤. 이전 버전: 2026-11-24 앱별 방침(기기 전용, 서버 없음)</p>
+<p class="meta">2026-12-08 고지(2026-12-15 시행): 대상 앱에 오도데이(OdoDay) 추가, 오도데이의 기기 저장·자동 백업 설명 추가. 수집 항목 변경 없음.<br>2026-11-26 수정: 동의 기록 보유 기간을 실제 동작(탈퇴 시 삭제)에 맞춤. 이전 버전: 2026-11-24 앱별 방침(기기 전용, 서버 없음)</p>
 
 <h1 id="en" style="margin-top:48px">GeunWorks Privacy Policy</h1>
-<p class="meta">Effective 2026-11-26 · <a href="terms.html#en">Terms of Service</a> · <a href="delete-account.html#en">Delete your account</a></p>
-<p>GeunWorks (“we”) provides the apps below (“the apps”). This policy applies to all five apps: PackMargin, LeaseNib, MowCue, VendTote and TreadBin (package names app.geunworks.packmargin, .leasenib, .mowcue, .vendtote, .treadbin).</p>
+<p class="meta">Effective 2026-12-15 (announced 2026-12-08) · <a href="terms.html#en">Terms of Service</a> · <a href="delete-account.html#en">Delete your account</a></p>
+<p>GeunWorks (“we”) provides the apps below (“the apps”). This policy applies to all six apps: PackMargin, LeaseNib, MowCue, VendTote, TreadBin and OdoDay (package names app.geunworks.packmargin, .leasenib, .mowcue, .vendtote, .treadbin, .ododay).</p>
 
 <h2>1. Two ways to use the apps</h2>
 <ul>
 <li><b>Without signing in (device mode):</b> everything you enter stays in the app’s private storage on your device. We receive nothing.</li>
+<li><b>OdoDay:</b> without signing in, your vehicle, odometer readings, replacement records, spec memos and reminder records stay only on your device and are never sent to a server. Even when you sign in, vehicle data is not sent to our server; the only account-mode data stored is the account information, birth year and month, consent records and the list of GeunWorks apps you use described in section 2. Replacement reminders are scheduled and shown on the device only; there is no push server.</li>
 <li><b>With an account (account mode):</b> when you sign up or accept a workspace invitation, the information in section 2 is stored on our server (Google Firebase) so your devices and team members can see the same data.</li>
 </ul>
 
@@ -124,7 +127,7 @@
 <p>You can access, correct or delete your data, restrict processing, or withdraw consent at any time. Change your name or delete your account in the app’s account settings, or use the <a href="delete-account.html#en">account deletion request</a> page or email us. We respond within 10 days.</p>
 
 <h2>9. Security</h2>
-<p>TLS in transit and Google Cloud encryption at rest; server rules that let only workspace members read data and limit writes by role; passwords are handled by Firebase Authentication and never seen by us; device-mode data is excluded from Android cloud backup, and user backup files are encrypted (AES-256-GCM) with a password you choose.</p>
+<p>TLS in transit and Google Cloud encryption at rest; server rules that let only workspace members read data and limit writes by role; passwords are handled by Firebase Authentication and never seen by us; device-mode data is excluded from Android cloud backup (except OdoDay: Android auto-backup may include the app’s local database and settings in your Google device backup, which we cannot access), and user backup files are encrypted (AES-256-GCM) with a password you choose.</p>
 
 <h2>10. Contact</h2>
 <p>Privacy officer: GeunWorks · <a href="mailto:mochahelp55@gmail.com">mochahelp55@gmail.com</a></p>
