@@ -13,13 +13,13 @@
 
 <h2>앱에서 바로 삭제하기</h2>
 <ol>
-<li>앱을 열고 하단 ‘전체 메뉴’ → ‘설정’ → ‘가족 설정·백업’으로 갑니다.</li>
-<li>가족 수첩의 소유자라면 먼저 ‘가족 연결 관리’를 열고 ‘가족 수첩 삭제’를 합니다. 가족 수첩이 남아 있으면 계정을 삭제할 수 없습니다.</li>
-<li>같은 화면 아래쪽 계정 영역의 ‘계정 삭제’를 누르고 안내를 확인한 뒤 비밀번호를 다시 입력해 삭제합니다.</li>
+<li>앱을 열고 하단 ‘더보기’ → ‘내 정보’로 갑니다.</li>
+<li>맨 아래 ‘계정 삭제(탈퇴)’를 누르고, 안내를 확인한 뒤 비밀번호를 다시 입력하고 ‘탈퇴하기’를 누릅니다.</li>
+<li>가족 수첩을 만든 보호자(소유자)라면 가족 수첩도 함께 삭제됩니다. 함께 쓰던 보호자도 그 수첩을 더 이상 볼 수 없습니다.</li>
 </ol>
 <ul>
 <li>삭제하면 서버의 데이터가 즉시 물리 삭제되며 되돌릴 수 없습니다. 인터넷 연결이 필요합니다.</li>
-<li>이 기기에만 있고 아직 서버에 올리지 못한 기록은 지우기 전에 먼저 저장하도록 안내합니다. 필요한 기록은 JSON 파일로 내보내 두세요.</li>
+<li>탈퇴할 때 따로 백업을 묻지 않습니다. 필요한 기록은 먼저 ‘더보기’ → ‘설정’에서 JSON 파일로 내보내 두세요.</li>
 <li>삭제하거나 로그아웃하면 이 기기의 수첩 사본도 지웁니다.</li>
 </ul>
 
@@ -34,7 +34,8 @@
 
 <h2>삭제되는 것과 남는 것</h2>
 <ul>
-<li>삭제: 가족 수첩 삭제 시 암호화된 가족 수첩, 보관 중인 이전 판(최대 3개), 기기·초대 정보. 계정 삭제 시 계정 정보(이메일 해시 식별값, 표시 이름, 비밀번호 확인값, 동의 기록)와 로그인 세션. 모두 즉시 물리 삭제입니다.</li>
+<li>삭제: 탈퇴하면 계정 정보(이메일 해시 식별값, 표시 이름, 비밀번호 확인값, 동의 기록)와 로그인 세션을 지웁니다. 소유자라면 암호화된 가족 수첩, 보관 중인 이전 판(최대 3개), 기기·초대 정보도 지웁니다. 모두 즉시 물리 삭제입니다.</li>
+<li>2년 동안 쓰지 않은 계정은 탈퇴하지 않아도 서버가 지웁니다(2027-01-17부터, <a href="privacy.html">개인정보처리방침</a> 6절).</li>
 <li>남는 것: 다른 기기에 이미 받아 둔 수첩 사본, 직접 내보낸 JSON·PDF 파일. 각 위치에서 직접 지워 주세요.</li>
 <li>서버 자체 기록에는 로그인 실패·오류 때의 경로, 처리 결과 코드, 시간, 해시된 계정 식별값, IP가 남을 수 있고 수첩 내용·이메일은 없습니다. 호스팅 업체(Cloudflare)가 자체 접속 기록을 따로 보관할 수 있으며 이는 이 삭제로 지워지지 않을 수 있습니다.</li>
 <li>가족 소유자가 아닌 보호자가 계정만 삭제하면 가족 수첩은 남고, 그 보호자의 계정과 기기 연결만 사라집니다.</li>
@@ -46,13 +47,13 @@
 
 <h2>Delete in the app</h2>
 <ol>
-<li>Open the app, tap “전체 메뉴” (All menu) at the bottom, then “설정” (Settings), then “가족 설정·백업” (Family settings and backup).</li>
-<li>If you own the family notebook, first open “가족 연결 관리” (Manage family connections) and tap “가족 수첩 삭제” (Delete family notebook). You cannot delete your account while a family notebook remains.</li>
-<li>In the account area of the same screen, tap “계정 삭제” (Delete account), review the notice and re-enter your password to delete.</li>
+<li>Open the app and tap “더보기” (More) at the bottom, then “내 정보” (My info).</li>
+<li>At the bottom, tap “계정 삭제(탈퇴)” (Delete account), review the notice, re-enter your password and tap “탈퇴하기” (Delete).</li>
+<li>If you created the family notebook (you are its owner), it is deleted as well, and guardians who shared it can no longer see it.</li>
 </ol>
 <ul>
 <li>Deletion physically removes the server data immediately and cannot be undone. It needs an internet connection.</li>
-<li>If records exist only on this device and are not yet uploaded, the app asks you to save them before erasing. Export a JSON file first if you need them.</li>
+<li>The app does not ask for a backup when you delete your account. If you need your records, first export a JSON file from “더보기” (More) → “설정” (Settings).</li>
 <li>Deleting or signing out also removes the notebook copy on this device.</li>
 </ul>
 
@@ -61,7 +62,8 @@
 
 <h2>What is deleted and what is kept</h2>
 <ul>
-<li>Deleted: when a family notebook is deleted, the encrypted family notebook, the stored previous versions (up to 3), and its device and invite records. When an account is deleted, the account data (hash-derived identifier, display name, password proof, consent record) and sign-in sessions. All are physically deleted immediately.</li>
+<li>Deleted: the account data (hash-derived identifier, display name, password proof, consent record) and sign-in sessions. For an owner, also the encrypted family notebook, the stored previous versions (up to 3), and its device and invite records. All are physically deleted immediately.</li>
+<li>Accounts not used for 2 years are deleted by the server even without a request (from 2027-01-17, <a href="privacy.html#en">Privacy Policy</a> section 6).</li>
 <li>Kept: notebook copies already on other devices and JSON or PDF files you exported. Delete them where they are.</li>
 <li>The server’s own records may keep the route, result code, time, hashed account identifier and IP address for failed sign-ins and errors, never notebook content or emails. The hosting provider (Cloudflare) may keep its own access logs separately, which this deletion may not remove.</li>
 <li>If a guardian who is not the family owner deletes only their account, the family notebook stays; only that guardian’s account and device link are removed.</li>
