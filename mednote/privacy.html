@@ -9,7 +9,8 @@
 <body>
 <main>
 <h1>약콕 · 내약기록 개인정보처리방침</h1>
-<p class="meta">기본 방침 시행일 2026-12-15 · 광고 관련 개정 시행일 2027-01-21 · <a href="#en">English</a> · <a href="terms.html">이용약관</a> · <a href="delete-account.html">계정·데이터 삭제 요청</a></p>
+<p class="meta">기본 방침 시행일 2026-12-15 · 구매 관련 개정 시행일 2026-12-31 · 광고 관련 개정 시행일 2027-01-21 · <a href="#en">English</a> · <a href="terms.html">이용약관</a> · <a href="delete-account.html">계정·데이터 삭제 요청</a></p>
+<p><strong>2026-12-24 변경 안내</strong> · 1.11.0부터 플러스 구매를 Google Play가 직접 처리합니다. 구매 확인을 맡기던 RevenueCat, Inc.에는 정보를 보내지 않으며, 이 변경은 2026-12-31부터 적용합니다.</p>
 <p><strong>2026-12-22 변경 안내</strong> · <a href="#ads-ko">광고 관련 변경사항은 2027-01-21부터 적용합니다.</a> 1.8.0 이하에서는 광고를 표시하지 않습니다.</p>
 <p>GeunWorks(이하 ‘운영자’)는 약콕 · Meds Done(이전 이름 내약기록 · MedNote, app.geunworks.mednote, 이하 ‘앱’)을 제공하며 개인정보 보호법 등 관련 법령을 지킵니다. 이 방침은 이 앱에만 적용됩니다.</p>
 <p>앱은 내가 쓴 약과 주사를 스스로 기록하는 도구입니다. 진단, 처방, 투여량이나 다음 사용 시점을 정하지 않으며 의료 조언을 하지 않습니다.</p>
@@ -30,7 +31,7 @@
 <tr><td>이메일로 가입한 경우: 이메일 주소, 비밀번호(Firebase가 복원할 수 없는 해시로만 저장하며 운영자는 볼 수 없음)</td><td>로그인, 가입 확인·비밀번호 재설정 메일, 앱을 다시 설치하거나 휴대폰을 바꿨을 때 같은 백업 찾기</td><td>Firebase 인증. 계정·기록을 삭제할 때까지</td></tr>
 <tr><td>Google 계정으로 로그인한 경우: Google 계정의 이메일 주소와 이름 등 기본 프로필</td><td>로그인, 같은 백업 찾기</td><td>Firebase 인증. 계정·기록을 삭제할 때까지</td></tr>
 <tr><td>삭제 표식: Firebase 계정 ID, 삭제 상태, 기기 임의 ID, 변경 시각(건강 기록 없음)</td><td>이미 삭제한 계정 아래로 백업이 다시 올라가지 않게 막기</td><td>Google Firebase. 기한 없이 보관</td></tr>
-<tr><td>플러스 구매 시: RevenueCat이 만든 임의 사용자 ID, Google Play 구매 정보(상품, 구매 토큰, 주문·환불 상태)</td><td>구매 확인, 구매 복원, 환불 반영</td><td>RevenueCat·Google. 각 회사의 방침과 법령에 따름</td></tr>
+<tr><td>플러스 구매 시: Google Play 구매 정보(상품, 구매 토큰, 서명)</td><td>구매 확인, 구매 복원, 환불 반영</td><td>이 휴대폰과 Google Play. 운영자에게 보내지 않습니다.</td></tr>
 </table>
 <p>앱은 기기의 위치 권한을 요청하지 않으며 연락처, 사진·카메라, 주민등록번호, 계좌·카드 번호를 수집하지 않습니다. 광고 버전에서 Google이 IP 주소 등으로 처리하는 정보는 <a href="#ads-ko">5절</a>에 설명합니다. 결제는 Google Play에서 처리되며 운영자는 카드 정보를 받지 않습니다.</p>
 
@@ -52,7 +53,6 @@
 <tr><td>Google LLC — Firebase Authentication</td><td>계정 ID, 이메일 주소와 비밀번호 해시, 로그인한 Google 계정의 식별자·이메일·이름 — 로그인, 가입 확인·비밀번호 재설정 메일</td><td>Google 데이터센터(미국 등 국외)</td></tr>
 <tr><td>Google LLC — Firebase App Check, Play Integrity</td><td>앱과 기기의 무결성 확인 정보 — 백업 요청 보호</td><td>Google 데이터센터(미국 등 국외)</td></tr>
 <tr><td>Google LLC — Google Play 결제</td><td>주문·결제 정보 — 플러스 결제</td><td>Google 데이터센터(미국 등 국외)</td></tr>
-<tr><td>RevenueCat, Inc.(미국)</td><td>RevenueCat 임의 사용자 ID, Google Play 구매 정보 — 구매 확인·복원. 건강 기록은 보내지 않습니다.</td><td>미국</td></tr>
 </table>
 <ul>
 <li>백업, 로그인, 구매 확인 시 해당 정보를 암호화된 연결(HTTPS)로 전송합니다. 광고 관련 이전은 5절을 참고하세요.</li>
@@ -97,7 +97,7 @@
 <li>백업과 Firebase 계정: 앱의 ‘계정·기록 삭제’로 이 계정의 모든 기기 백업, Firebase 앱 계정(이메일 계정이면 이메일 주소와 비밀번호 해시 포함), 이 휴대폰의 기록을 차례로 지웁니다. Google 계정 자체는 지워지지 않습니다.</li>
 <li>삭제 표식: 다시 올라오는 백업을 막기 위해 건강 기록이 없는 최소 표식을 기한 없이 보관합니다.</li>
 <li>지워지지 않는 것: 다른 휴대폰에 있는 기록, 이미 내보낸 PDF·JSON 파일. 각 위치에서 직접 지워 주세요.</li>
-<li>구매 기록: Google Play와 RevenueCat이 각 회사의 방침과 법령에 따라 보관하며, 앱의 삭제 기능으로 지워지지 않습니다.</li>
+<li>구매 기록: Google Play가 Google의 방침과 법령에 따라 보관하며, 앱의 삭제 기능으로 지워지지 않습니다.</li>
 </ul>
 
 <h2>10. 아동</h2>
@@ -112,7 +112,7 @@
 <li>서버 접근 규칙이 로그인한 본인의 계정 경로만 읽고 쓰게 하며, 형식·크기·백업 번호를 검사합니다.</li>
 <li>Firebase App Check로 백업 요청이 정상 앱에서 왔는지 확인합니다.</li>
 <li>휴대폰의 기록은 앱 전용 저장소에 두고 Android 자동 백업에서 제외합니다.</li>
-<li>구매는 서명이 확인된 응답만 인정합니다. 앱에는 RevenueCat 공개 키만 넣고 비밀 키는 넣지 않습니다.</li>
+<li>구매는 Google Play의 서명을 휴대폰에서 확인한 것만 인정합니다. 앱에는 확인용 공개 키만 있고 비밀 키는 없습니다.</li>
 </ul>
 
 <h2>13. 개인정보 보호책임자와 문의</h2>
@@ -124,7 +124,8 @@
 
 <h1 id="en" lang="en" style="margin-top:48px">Meds Done · MedNote Privacy Policy</h1>
 <div lang="en">
-<p class="meta">Base policy effective 2026-12-15 · Advertising changes effective 2027-01-21 · <a href="terms.html#en">Terms of Service</a> · <a href="delete-account.html#en">Delete your account and data</a></p>
+<p class="meta">Base policy effective 2026-12-15 · Purchase changes effective 2026-12-31 · Advertising changes effective 2027-01-21 · <a href="terms.html#en">Terms of Service</a> · <a href="delete-account.html#en">Delete your account and data</a></p>
+<p><strong>Notice posted 2026-12-24</strong> · From version 1.11.0, Google Play handles Plus purchases directly. No information is sent to RevenueCat, Inc., which used to verify purchases. This change takes effect on 2026-12-31.</p>
 <p><strong>Notice posted 2026-12-22</strong> · <a href="#ads-en">The advertising changes take effect on 2027-01-21.</a> Version 1.8.0 and earlier show no ads.</p>
 <p>GeunWorks (“we”) provides Meds Done, formerly MedNote (app.geunworks.mednote, “the app”). This policy applies to this app only.</p>
 <p>The app is a tool for keeping your own record of the medicines and injections you use. It does not diagnose, prescribe, decide doses or when to take the next one, and it does not give medical advice.</p>
@@ -145,7 +146,7 @@
 <tr><td>If you sign up with email: email address and password (stored by Firebase only as a one-way hash; we cannot see it)</td><td>Sign-in, verification and password reset emails, finding the same backup after reinstalling or changing phones</td><td>Firebase Authentication, until you delete your account and records</td></tr>
 <tr><td>If you sign in with Google: basic profile such as the Google account email address and name</td><td>Sign-in, finding the same backup</td><td>Firebase Authentication, until you delete your account and records</td></tr>
 <tr><td>Deletion marker: Firebase account ID, deleted state, device random ID, time changed (no health records)</td><td>Preventing backups from being uploaded again under a deleted account</td><td>Google Firebase, kept with no end date</td></tr>
-<tr><td>If you buy Plus: a random user ID created by RevenueCat and Google Play purchase data (product, purchase token, order and refund status)</td><td>Verifying, restoring and refunding purchases</td><td>RevenueCat and Google, under their own policies and the law</td></tr>
+<tr><td>If you buy Plus: Google Play purchase data (product, purchase token, signature)</td><td>Verifying, restoring and refunding purchases</td><td>This phone and Google Play. It is not sent to us.</td></tr>
 </table>
 <p>The app does not request device location permission or collect contacts, photos, camera data, national ID, or bank or card numbers. See <a href="#ads-en">section 5</a> for how Google may use IP addresses and other information in ad-supported versions. Payments are handled by Google Play; we never receive card details.</p>
 
@@ -166,7 +167,6 @@
 <li>Google LLC — Firebase Authentication: account ID, email address and password hash, and the ID, email and name of the Google account you sign in with, for sign-in and verification and password reset emails. Processed in Google data centers, including outside Korea (such as the United States).</li>
 <li>Google LLC — Firebase App Check and Play Integrity: app and device integrity signals, to protect backup requests. Google data centers, including outside Korea.</li>
 <li>Google LLC — Google Play billing: order and payment data for Plus. Google data centers, including outside Korea.</li>
-<li>RevenueCat, Inc. (United States): RevenueCat random user ID and Google Play purchase data, to verify and restore purchases. No health records are sent.</li>
 </ul>
 <p>Backup, sign-in and purchase verification use encrypted connections (HTTPS). You can record without using backup or buying Plus. Backup consent and ad choices are separate. Turning off backup does not prevent ad-related processing in the free version. See section 5 for advertising transfers.</p>
 
@@ -208,7 +208,7 @@
 <li>Backups and Firebase account: “Delete account and records” in the app deletes all device backups for the account, the Firebase app account and the records on this phone, in that order (for an email account, this includes the email address and password hash). Your Google account itself is not deleted.</li>
 <li>Deletion marker: a minimal marker with no health records is kept with no end date to block re-uploads.</li>
 <li>Not deleted: records on other phones and PDF or JSON files you exported. Delete them where they are.</li>
-<li>Purchase records: kept by Google Play and RevenueCat under their own policies and the law; the app’s deletion does not remove them.</li>
+<li>Purchase records: kept by Google Play under Google’s policies and the law; the app’s deletion does not remove them.</li>
 </ul>
 
 <h2>10. Children</h2>
@@ -218,7 +218,7 @@
 <p>You can access, correct or delete your data, restrict processing, or withdraw consent at any time. In the app you can view records and export raw JSON (access), edit records (correction), turn backup off (restriction and withdrawal of consent), and delete your account and records (deletion). If you cannot use the app, use the <a href="delete-account.html#en">deletion request</a> page or email us. We respond within 10 days.</p>
 
 <h2>12. Security</h2>
-<p>Traffic between the app and Firebase is encrypted with HTTPS. Server rules let only the signed-in owner read and write their own account path and check format, size and backup number. Firebase App Check checks that backup requests come from the genuine app. Records on your phone stay in app-private storage and are excluded from Android auto backup. Only signed purchase responses are accepted; the app contains only RevenueCat’s public key, never a secret key.</p>
+<p>Traffic between the app and Firebase is encrypted with HTTPS. Server rules let only the signed-in owner read and write their own account path and check format, size and backup number. Firebase App Check checks that backup requests come from the genuine app. Records on your phone stay in app-private storage and are excluded from Android auto backup. Purchases count only after this phone has checked Google Play’s signature; the app holds only the public key for that and no secret key.</p>
 
 <h2>13. Contact</h2>
 <p>GeunWorks · Privacy contact: <a href="mailto:mochahelp55@gmail.com">mochahelp55@gmail.com</a></p>
