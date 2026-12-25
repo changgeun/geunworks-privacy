@@ -12,6 +12,7 @@
 <p class="meta">시행일 2026-12-25(이전 판 2026-12-06) · <a href="#en">English</a> · <a href="terms.html">이용약관</a> · <a href="delete-account.html">계정·데이터 삭제 안내</a></p>
 <p><strong>변경 안내(2026-12-18 게시, 2026-12-25 시행):</strong> 가입할 때 “아이의 부모 등 법정대리인이거나 법정대리인의 동의를 받았다”는 확인을 함께 받고 그 기록을 남깁니다. 그 밖의 내용은 이전 판(2026-12-06)과 같습니다.</p>
 <p><strong>변경 안내(2026-12-18 게시, 2027-01-17 시행):</strong> 2년 동안 쓰지 않은 계정과 그 계정만 쓰던 가족 기록은 지웁니다. 다른 보호자가 쓰고 있는 가족 수첩은 남깁니다(6절).</p>
+<p><strong>변경 안내(2026-12-25 게시):</strong> 웹과 앱 1.68부터는 로그인하지 않아도 수첩을 쓸 수 있습니다. 로그인하지 않고 쓴 기록은 이 기기에만 있고 운영자의 서버로 보내지 않습니다. 가입한 분의 정보를 모으고 쓰는 방법은 바뀌지 않습니다.</p>
 <p><strong>변경 안내(2026-12-24 게시, 2027-01-01 시행):</strong> 누군가 가입 메일을 마구 보내 메일 발송이 멈추는 일을 막으려고, 같은 접속 주소에서 하루에 보낼 수 있는 가입 메일과 비밀번호 재설정 메일 수를 제한합니다. 이를 위해 해시된 IP 주소(IPv6는 앞부분만)와 보낸 횟수를 24시간 동안 쓰고, 그 뒤 하루 안에 지웁니다(1절 표). 수첩 내용이나 이메일 주소는 이 기록에 들어가지 않습니다.</p>
 <p><strong>바로잡음(2026-12-19 게시):</strong> 앱 가족 화면의 ‘가족 수첩 삭제’ 버튼이 없어지고 소유자가 탈퇴할 때 가족 수첩을 함께 지우도록 바뀐 화면에 맞춰 1-1절·6절·7절·8절 문장을 고쳤습니다. 지우는 정보와 지우는 방식은 같습니다.</p>
 <p><strong>바로잡음(2026-12-22 게시):</strong> 비밀번호를 다시 정할 때 예전 기록을 지우고 새로 시작하던 길을 없앴습니다. 비밀번호 재설정은 어떤 경우에도 기록을 지우지 않습니다(3절).</p>
@@ -31,7 +32,7 @@
 <tr><td>서버 자체 기록: 로그인 실패·오류 때의 요청 경로, 처리 결과 코드, 오류 이름, 소요 시간, 해시된 계정 식별값, IP 주소(해당하는 경우). 로그인 시도와 가입 메일 수 제한을 위한 해시된 IP와 횟수</td><td>오류 확인, 로그인 시도와 가입 메일 수 제한 등 보안</td><td>Cloudflare 서버 로그. 시도 횟수 기록은 15분 동안 쓰고 하루 안에 지움(가입 메일 하루 한도 기록은 2027-01-01부터 24시간 동안 쓰고 그 뒤 하루 안에 지움). 이메일, 비밀번호, 토큰, 수첩 내용은 남기지 않음. 호스팅 업체(Cloudflare)가 자체 접속 기록을 따로 보관할 수 있음</td></tr>
 </table>
 <p>앱은 위치, 연락처, 카메라, 주민등록번호, 계좌·카드 번호를 수집하지 않으며 광고 ID를 쓰지 않습니다. 광고·분석·추적 SDK가 없습니다.</p>
-<p>가입할 때 위 필수 항목과 아래 민감정보 처리에 각각 동의를 받습니다. 동의하지 않으면 가입할 수 없으며, 이 서비스는 계정이 있어야 쓸 수 있습니다.</p>
+<p>가입할 때 위 필수 항목과 아래 민감정보 처리에 각각 동의를 받습니다. 동의하지 않으면 가입할 수 없습니다. 가입하지 않아도 이 기기에서만 수첩을 쓸 수 있고(웹과 앱 1.68부터), 이때 기록은 서버로 보내지 않습니다.</p>
 
 <h2 id="health">1-1. 민감정보(아이 건강 기록)의 처리</h2>
 <ul>
@@ -60,7 +61,7 @@
 </table>
 <ul>
 <li>이전 시기와 방법: 가입, 로그인, 동기화 때 암호화된 네트워크(HTTPS)로 전송합니다. 가입 인증·비밀번호 재설정 메일은 가입을 요청할 때 암호화된 연결(TLS)로 Google에 보냅니다.</li>
-<li>거부 방법과 효과: 국외 이전을 원하지 않으면 가입하지 않거나 계정을 삭제해야 합니다. 이 서비스는 계정이 있어야 쓸 수 있습니다.</li>
+<li>거부 방법과 효과: 국외 이전을 원하지 않으면 가입하지 않거나 계정을 삭제해야 합니다. 가입하지 않으면 기록은 이 기기에만 있습니다(웹과 앱 1.68부터).</li>
 </ul>
 
 <h2>5. 제3자 제공</h2>
@@ -105,6 +106,7 @@
 <p class="meta">Effective 2026-12-25 (previous version 2026-12-06) · <a href="terms.html#en">Terms of Service</a> · <a href="delete-account.html#en">Delete your account and data</a></p>
 <p><strong>Notice of change (posted 2026-12-18, effective 2026-12-25):</strong> at sign-up we also ask you to confirm that you are the child’s parent or other legal guardian, or have that guardian’s consent, and we keep a record of it. Everything else is unchanged from the previous version (2026-12-06).</p>
 <p><strong>Notice of change (posted 2026-12-18, effective 2027-01-17):</strong> we delete accounts not used for 2 years, along with family records used only by that account. Family notebooks still used by another guardian are kept (section 6).</p>
+<p><strong>Notice of change (posted 2026-12-25):</strong> on the web and from app version 1.68, you can use the notebook without signing in. Records made without signing in stay on this device and are not sent to our server. How we collect and use the information of people who sign up does not change.</p>
 <p><strong>Notice of change (posted 2026-12-24, effective 2027-01-01):</strong> to stop anyone from flooding our sign-up email and blocking it for others, we limit how many sign-up and password reset emails can be requested from the same network address in a day. For this we keep a hashed IP address (only the first part for IPv6) and the number of emails for 24 hours and delete them within the following day (table in section 1). This record contains no notebook contents or email addresses.</p>
 <p><strong>Correction (posted 2026-12-19):</strong> the app no longer has a “Delete family notebook” button on the family screen; the family notebook is now deleted when its owner deletes their account. Sections 1-1, 6, 7 and 8 were updated to match. What is deleted, and how, is unchanged.</p>
 <p><strong>Correction (posted 2026-12-22):</strong> resetting a password no longer has a path that erases old records and starts over. A password reset never deletes your records (section 3).</p>
@@ -124,7 +126,7 @@
 <tr><td>Server’s own records: request path, result code, error name, duration, hashed account identifier and IP address (where applicable) for failed sign-ins and errors; hashed IP address and count for limits on sign-in attempts and sign-up emails</td><td>Troubleshooting and security such as limits on sign-in attempts and sign-up emails</td><td>Cloudflare server logs. Attempt counts are used for 15 minutes and removed within a day (from 2027-01-01, the daily sign-up email count is used for 24 hours and removed within the following day). We never log emails, passwords, tokens or notebook contents. The hosting provider (Cloudflare) may keep its own access logs separately</td></tr>
 </table>
 <p>The app does not collect location, contacts, camera, national ID, or bank or card numbers, and it does not use the advertising ID. It has no ads, analytics or tracking SDK.</p>
-<p>At sign-up we ask for consent to the required items above and, separately, to the processing of sensitive information below. You cannot sign up without it, and the service requires an account.</p>
+<p>At sign-up we ask for consent to the required items above and, separately, to the processing of sensitive information below. You cannot sign up without it. You can still use the notebook on this device only, without an account (on the web and from app version 1.68), and those records are not sent to our server.</p>
 
 <h2>1-1. Sensitive information (the child’s health records)</h2>
 <ul>
@@ -150,7 +152,7 @@
 <li>Google LLC (Gmail): the recipient address and content of sign-up verification and password reset emails, for sending them. Data may be processed and stored in Google data centers outside Korea (such as the United States).</li>
 <li>Cloudflare, Inc. (Workers, D1): all server-held data in section 1 (account, encrypted notebook, session and device values, records of failed sign-ins and errors), for running the service and storing data. Data may be processed and stored in Cloudflare data centers outside Korea (such as the United States).</li>
 <li>Data is sent over encrypted connections (HTTPS) when you sign up, sign in or sync.</li>
-<li>If you do not want an overseas transfer, do not sign up or delete your account. The service requires an account.</li>
+<li>If you do not want an overseas transfer, do not sign up, or delete your account. Without an account, records stay on this device only (on the web and from app version 1.68).</li>
 </ul>
 
 <h2>5. Sharing</h2>
